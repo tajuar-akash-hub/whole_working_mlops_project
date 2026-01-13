@@ -1,0 +1,89 @@
+
+S
+3
+__dummy"
+__dummy_idJbangla_hate_speech_detection
+¼Ý‰Ë€À­¼Ý‰Ë€À­
+”
+t
+prediction_id"Unique identifier for a prediction"prediction_idB
+type
+predictionJbangla_hate_speech_detection
+¼Ý‰ËÀÅ­¼Ý‰ËÀÅ­
+
+p
+text_id*Unique identifier for a Bangla text sample"text_idB
+type
+identifierJbangla_hate_speech_detection
+¼Ý‰ËÈÈÊ­¼Ý‰ËÈÈÊ­1"$9f18b26b-f031-439f-82e7-03548a589eb9*ãÞ‰Ëˆ€­œ2Þ
+§
+prediction_cachebangla_hate_speech_detectionprediction_id"
+
+prediction"
+confidence_score"
+text_id*
+version1*
+
+teamml2€õ$:ºevent_timestamp*created_timestampZdata/prediction_cache.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/prediction_cache.parquet’¼Ý‰ËàŸŽ›"¼Ý‰ËÐð ­@R8Cached predictions with timestamps and confidence scoresZml-teamb
+prediction_id2
+¼Ý‰Ë€ÑÏ­ãÞ‰Ë˜·è}
+ãéäÊøÂ“]€Ð‹Ë2Ü
+¤
+tokenized_featuresbangla_hate_speech_detectiontext_id"
+	input_ids"
+attention_mask*
+version1*
+
+teamml2€šž:¾event_timestamp*created_timestampZ!data/tokenized_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/tokenized_features.parquet’¼Ý‰Ëðü‰›"¼Ý‰Ë°ƒº­@RJTokenized Bangla text features (input_ids, attention_mask) for model inputZml-teamb
+text_id3
+¼Ý‰Ëˆ×Ú­ãÞ‰Ë Ñæ
+ãÄëÉè»¿~€Ð‹Ë2¥
+ì
+embedding_featuresbangla_hate_speech_detectiontext_id"
+	embedding*
+version1*
+
+teamml2€šž:®event_timestamp*created_timestampZdata/embeddings.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/embeddings.parquet’¼Ý‰ËÀô‘›"¼Ý‰Ë°°«­@R6BanglaERT embeddings and hidden states for predictionsZml-teamb
+text_id4
+¼Ý‰ËÐ¡ä­ãÞ‰Ë˜é¤œ
+ãÄëÉè«¾Ž€Ð‹Ë:â
+Á
+prediction_monitoringbangla_hate_speech_detectionô
+prediction_cache
+
+prediction
+confidence_score
+text_id*created_timestamp:created_timestampB†event_timestamp*created_timestampZdata/prediction_cache.parquet¢data/prediction_cache.parquet’¼Ý‰ËàŸŽ›"¼Ý‰ËÐð ­"
+stage
+monitoring
+¼Ý‰ËØ­í­¼Ý‰ËØ­í­:œ
+û
+inference_featuresbangla_hate_speech_detectionê
+tokenized_features
+	input_ids
+attention_mask*created_timestamp:created_timestampBŠevent_timestamp*created_timestampZ!data/tokenized_features.parquet¢data/tokenized_features.parquet’¼Ý‰Ëðü‰›"¼Ý‰Ë°ƒº­Å
+embedding_features
+	embedding*created_timestamp:created_timestampBzevent_timestamp*created_timestampZdata/embeddings.parquet¢data/embeddings.parquet’¼Ý‰ËÀô‘›"¼Ý‰Ë°°«­"
+stage	inference
+¼Ý‰ËðŠö­¼Ý‰ËðŠö­:š
+ù
+training_featuresbangla_hate_speech_detectionê
+tokenized_features
+	input_ids
+attention_mask*created_timestamp:created_timestampBŠevent_timestamp*created_timestampZ!data/tokenized_features.parquet¢data/tokenized_features.parquet’¼Ý‰Ëðü‰›"¼Ý‰Ë°ƒº­Å
+embedding_features
+	embedding*created_timestamp:created_timestampBzevent_timestamp*created_timestampZdata/embeddings.parquet¢data/embeddings.parquet’¼Ý‰ËÀô‘›"¼Ý‰Ë°°«­"
+stagetraining
+¼Ý‰ËØ÷þ­¼Ý‰ËØ÷þ­RŒ
+×
+,feast.infra.online_stores.sqlite.SqliteTable"¦
+sC:\Users\User\Desktop\mlops_uni\MWC-Module-3-Modular-Workflow-and-Project-Setup-Basics\feature_repo\online_store.db/bangla_hate_speech_detection_embedding_features
+Õ
+,feast.infra.online_stores.sqlite.SqliteTable"¤
+sC:\Users\User\Desktop\mlops_uni\MWC-Module-3-Modular-Workflow-and-Project-Setup-Basics\feature_repo\online_store.db-bangla_hate_speech_detection_prediction_cache
+×
+,feast.infra.online_stores.sqlite.SqliteTable"¦
+sC:\Users\User\Desktop\mlops_uni\MWC-Module-3-Modular-Workflow-and-Project-Setup-Basics\feature_repo\online_store.db/bangla_hate_speech_detection_tokenized_featuresbÙevent_timestamp*created_timestampZdata/prediction_cache.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/prediction_cache.parquetªbangla_hate_speech_detection’¼Ý‰ËàŸŽ›"¼Ý‰ËÐð ­bÍevent_timestamp*created_timestampZdata/embeddings.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/embeddings.parquetªbangla_hate_speech_detection’¼Ý‰ËÀô‘›"¼Ý‰Ë°°«­bŸ	event_timestamp*created_timestampŠfeast.data_source.PushSource¢prediction_pushªbangla_hate_speech_detectionÒ†event_timestamp*created_timestampZdata/prediction_cache.parquet¢data/prediction_cache.parquet’¼Ý‰ËàŸŽ›"¼Ý‰ËÐð ­’¼Ý‰Ë¸”¤›"¼Ý‰Ëè²²­bÝevent_timestamp*created_timestampZ!data/tokenized_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢data/tokenized_features.parquetªbangla_hate_speech_detection’¼Ý‰Ëðü‰›"¼Ý‰Ë°ƒº­Š>
+
+bangla_hate_speech_detection
+¼Ý‰Ë Ý¸›¼Ý‰Ë Ý¸›

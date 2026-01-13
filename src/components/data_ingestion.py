@@ -22,8 +22,10 @@ class DataIngestion:
         logging.info("Data Ingesion has been started")
         try: 
             logging.info("Data reading using Pandas from local file system")
-            data = pd.read_csv(os.path.join("data-source", "income_cleandata.csv"))
+            data = pd.read_csv(os.path.join("data-source", "main_dataset.csv"))
             logging.info("Data Reading has been completed")
+            logging.info(f"Dataset shape: {data.shape}")
+            logging.info(f"Columns: {data.columns.tolist()}")
 
             os.makedirs(os.path.dirname(self.ingestion_config.raw_data_path), exist_ok=True)
             data.to_csv(self.ingestion_config.raw_data_path, index=False)

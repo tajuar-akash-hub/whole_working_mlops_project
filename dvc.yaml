@@ -1,0 +1,30 @@
+stages:
+  data_ingestion:
+    cmd: python bangla_train.py
+    deps:
+      - data-source/main_dataset.csv
+      - src/components/bangla_data_transformation.py
+      - bangla_train.py
+    outs:
+      - artifacts/data_ingestion/raw.csv
+      - artifacts/data_ingestion/train.csv
+      - artifacts/data_ingestion/test.csv
+    metrics:
+      - artifacts/data_ingestion/train.csv:
+          cache: false
+
+  model_training:
+    cmd: python bangla_train.py
+    deps:
+      - data-source/main_dataset.csv
+      - src/components/bangla_data_transformation.py
+      - src/components/bangla_model_trainer.py
+      - bangla_train.py
+    outs:
+      - artifacts/model_trainer/bangla_bert_model
+      - artifacts/model_trainer/training_results.pkl
+      - artifacts/model_trainer/data_info.pkl
+      - artifacts/model_trainer/training_config.pkl
+    metrics:
+      - artifacts/model_trainer/training_results.json:
+          cache: false
